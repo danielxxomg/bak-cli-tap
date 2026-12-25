@@ -1,22 +1,37 @@
 {
-    "version": "1.4.1",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/danielxxomg/bak-cli/releases/download/v1.4.1/bak_1.4.1_windows_amd64.zip",
-            "bin": [
-                "bak.exe"
-            ],
-            "hash": "71e375cecdeb1550c537330cc01df23db22f28b5bcb86eca1a3744dba015bb80"
-        },
-        "arm64": {
-            "url": "https://github.com/danielxxomg/bak-cli/releases/download/v1.4.1/bak_1.4.1_windows_arm64.zip",
-            "bin": [
-                "bak.exe"
-            ],
-            "hash": "d1c7dc910a8d79cb658b748d672f222accf79868ddaada97b130397daf5c4ffb"
-        }
+  "version": "2.0.0",
+  "description": "Local-first history, undo, and encrypted bundles for AI agent configs",
+  "homepage": "https://github.com/danielxxomg/bak-cli",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.0.0/bak-2.0.0-x86_64-pc-windows-msvc.zip",
+      "hash": "4293f27019ef8db49c0614e85b27e908b9aed4658033b88f74ba0651b92f2214",
+      "extract_dir": "bak-2.0.0-x86_64-pc-windows-msvc"
     },
-    "homepage": "https://github.com/danielxxomg/bak-cli",
-    "license": "MIT",
-    "description": "Backup and restore your AI coding setup across machines"
+    "arm64": {
+      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.0.0/bak-2.0.0-aarch64-pc-windows-msvc.zip",
+      "hash": "9fe38b7981cb9478d10b60b9f78a2fd1022fe7830d4dd7f5e4d59eebe652bf6b",
+      "extract_dir": "bak-2.0.0-aarch64-pc-windows-msvc"
+    }
+  },
+  "bin": "bak.exe",
+  "checkver": {
+    "github": "https://github.com/danielxxomg/bak-cli"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/danielxxomg/bak-cli/releases/download/v$version/bak-$version-x86_64-pc-windows-msvc.zip",
+        "extract_dir": "bak-$version-x86_64-pc-windows-msvc"
+      },
+      "arm64": {
+        "url": "https://github.com/danielxxomg/bak-cli/releases/download/v$version/bak-$version-aarch64-pc-windows-msvc.zip",
+        "extract_dir": "bak-$version-aarch64-pc-windows-msvc"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/checksums.txt"
+    }
+  }
 }
