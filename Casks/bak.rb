@@ -1,14 +1,14 @@
 cask "bak" do
-  version "2.0.1"
+  version "2.1.0"
 
   on_macos do
     on_intel do
-      sha256 "37cbd65e186aced78e216b17afcb7083b7aaa296c4f745bf3c44b032bb994834"
+      sha256 "039bbfc1a28e32bfe05965bc5f6881d1463d1071237f4b078ba72757f27dcdf4"
       url "https://github.com/danielxxomg/bak-cli/releases/download/v#{version}/bak-#{version}-x86_64-apple-darwin.tar.gz"
       binary "bak-#{version}-x86_64-apple-darwin/bak"
     end
     on_arm do
-      sha256 "eee691c1354786eed6bfbc4b4718625d2bc77113b5d54ec41beea6b5626f494c"
+      sha256 "035a705ab66f591a33a5ebe54c6e941ff09fcdd1146bb45f8b467bb3a0016541"
       url "https://github.com/danielxxomg/bak-cli/releases/download/v#{version}/bak-#{version}-aarch64-apple-darwin.tar.gz"
       binary "bak-#{version}-aarch64-apple-darwin/bak"
     end
@@ -16,12 +16,12 @@ cask "bak" do
 
   on_linux do
     on_intel do
-      sha256 "06c39a3e1d66dcc5acf71ed19c63cceed8679e3b8c6f49a85fcb8e6c4b666ad0"
+      sha256 "3f2ae7f45bc418d6caec9589cf043e2092608ddaf146abe3f6bf2fc05b14a01d"
       url "https://github.com/danielxxomg/bak-cli/releases/download/v#{version}/bak-#{version}-x86_64-unknown-linux-gnu.tar.gz"
       binary "bak-#{version}-x86_64-unknown-linux-gnu/bak"
     end
     on_arm do
-      sha256 "a90156ad3417c9d701d0a90e332c32f5426c950a8ad57e6c81c49dbf7450bbd5"
+      sha256 "477ea7784e0eb9412d5b8f6b2a60a47e3d09980792f0f9d50a05e9b6b3c32b96"
       url "https://github.com/danielxxomg/bak-cli/releases/download/v#{version}/bak-#{version}-aarch64-unknown-linux-gnu.tar.gz"
       binary "bak-#{version}-aarch64-unknown-linux-gnu/bak"
     end
