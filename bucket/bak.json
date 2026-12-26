@@ -1,18 +1,18 @@
 {
-  "version": "2.0.1",
+  "version": "2.1.0",
   "description": "Local-first history, undo, and encrypted bundles for AI agent configs",
   "homepage": "https://github.com/danielxxomg/bak-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.0.1/bak-2.0.1-x86_64-pc-windows-msvc.zip",
-      "hash": "73bf1f3102556cde3615b91d997693bf517e56f41ccb22cc7cd35d2888e63b94",
-      "extract_dir": "bak-2.0.1-x86_64-pc-windows-msvc"
+      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.1.0/bak-2.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "cf212f8b5cfbbb3cc7fb440d914992260af93f5e6c102dd26da3453dce800b14",
+      "extract_dir": "bak-2.1.0-x86_64-pc-windows-msvc"
     },
     "arm64": {
-      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.0.1/bak-2.0.1-aarch64-pc-windows-msvc.zip",
-      "hash": "08a2bb47b38c421c071a7547e5dc3504a7510a8cfa98085926ae9be32e2cd2cb",
-      "extract_dir": "bak-2.0.1-aarch64-pc-windows-msvc"
+      "url": "https://github.com/danielxxomg/bak-cli/releases/download/v2.1.0/bak-2.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": "07223ad40a3d7221eeb9273770125d929d516878d21fe10fe1bddebd26aa209b",
+      "extract_dir": "bak-2.1.0-aarch64-pc-windows-msvc"
     }
   },
   "bin": "bak.exe",
